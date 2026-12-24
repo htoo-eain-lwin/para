@@ -151,7 +151,18 @@ html { background: var(--ink); color: var(--text); font-family: var(--bodyfont);
   .beat .row { margin-top: 12px; }
   .title { font-size: min(10vw, 5.4vh); padding-bottom: 1%; }
 }
-@media (max-width: 340px) { .title { opacity: 0 !important; } }
+@media (max-width: 340px) {
+  .title { opacity: 0 !important; }
+  .nav { gap: 0; margin: 0 -5px; }
+  .nav a { padding: 0 5px; font-size: .875rem; }
+  .nav a::after { left: 5px; right: 5px; }
+  .beat h2 { font-size: 1.6rem; }
+  .beat p, .beat address { margin-top: 8px; line-height: 1.45; }
+  .beat .row, .stores { margin-top: 12px; gap: 8px; }
+  .beat small { margin-top: 10px; }
+  .stores a { padding: 8px 10px; }
+  .cue { white-space: nowrap; }
+}
 @media (max-width: 820px) and (max-height: 560px) {
   .bar { flex-wrap: nowrap; gap: 8px; padding: 6px 16px 14px; }
   .bar nav { order: 0; width: auto; }
