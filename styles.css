@@ -6,14 +6,14 @@
   --amber: #e68a2e;
   --amber-hi: #f29d47;
   --on-amber: #12151a;
-  --edge: rgba(228, 235, 244, .34);
+  --edge: rgba(228, 235, 244, .5);
   --gutter: clamp(20px, 4.4vw, 68px);
   --display: "Space Grotesk", system-ui, sans-serif;
   --bodyfont: Inter, system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--ink); color: var(--text); font-family: var(--bodyfont); -webkit-font-smoothing: antialiased; }
-:focus-visible { outline: 3px solid var(--amber-hi); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--amber-hi); outline-offset: 2px; box-shadow: 0 0 0 6px var(--ink); border-radius: 4px; }
 
 /* The track gives the page its scroll length. Everything else is fixed. */
 .track { height: 780vh; height: 780lvh; }
@@ -40,6 +40,7 @@ html { background: var(--ink); color: var(--text); font-family: var(--bodyfont);
 .title {
   display: flex; align-items: center; justify-content: center; padding: 0 0 1.5% .06em;
   font: 700 clamp(2.4rem, min(6.6vw, 11.8vh), 7.8rem)/.95 var(--display); letter-spacing: .06em; white-space: nowrap;
+  text-shadow: 0 0 .35em rgba(11,15,20,.6), 0 0 .08em rgba(11,15,20,.55);
 }
 
 /* Shade behind the copy, so text holds contrast on every photo */
@@ -63,7 +64,7 @@ html { background: var(--ink); color: var(--text); font-family: var(--bodyfont);
   color: var(--soft); text-decoration: none; white-space: nowrap;
 }
 .nav a:hover, .nav a[aria-current] { color: var(--text); }
-.nav a::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 5px; height: 2px; background: var(--amber); transform: scaleX(0); transform-origin: left; transition: transform .25s ease-out; }
+.nav a::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 5px; height: 2px; background: var(--text); transform: scaleX(0); transform-origin: left; transition: transform .25s ease-out; }
 .nav a[aria-current]::after { transform: scaleX(1); }
 
 .btn {
@@ -93,7 +94,7 @@ html { background: var(--ink); color: var(--text); font-family: var(--bodyfont);
   border: 1px solid var(--edge); border-radius: 8px; background: rgba(11,15,20,.82); color: var(--soft); text-decoration: none; line-height: 1.4;
 }
 .stores a:hover { border-color: var(--amber); }
-.stores span { display: grid; place-items: center; height: 60px; padding: 6px; border-radius: 4px; background: #fff; }
+.stores span { display: grid; place-items: center; height: 60px; padding: 6px; border-radius: 4px; background: #e9ecef; }
 .stores img { max-width: 100%; max-height: 48px; }
 .stores b { display: block; color: var(--amber-hi); font: 600 1rem/1.4 var(--display); }
 .beat small { display: block; width: fit-content; margin-top: 22px; padding: 4px 10px 8px; border-radius: 4px; background: rgba(11,15,20,.72); font-size: .875rem; line-height: 1.5; color: var(--soft); }

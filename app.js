@@ -60,7 +60,7 @@
   const stage = $('.stage');
   const bar = $('.bar');
   const contact = $('.bar .btn');
-  const beats = [...document.querySelectorAll('.beat')].map((el, i) => ({ el, w: BEATS[i], side: i < 2 ? 't' : el.classList.contains('right') ? 'r' : 'l' }));
+  const beats = [...document.querySelectorAll('.beat')].map((el, i) => ({ el, w: BEATS[i], side: i === 0 ? 't' : el.classList.contains('right') ? 'r' : 'l' }));
   const shade = { t: $('.shade .t'), l: $('.shade .l'), r: $('.shade .r') };
   const cue = $('.cue');
   const cutEl = $('.cut');
